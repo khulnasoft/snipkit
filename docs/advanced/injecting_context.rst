@@ -1,0 +1,54 @@
+.. _injecting-extra-content:
+
+Injecting Extra Context
+-----------------------
+
+You can specify an ``extra_context`` dictionary that will override values from ``snipkit.json`` or ``.snipkitrc``:
+
+.. code-block:: python
+
+    snipkit(
+        'snipkit-pypackage/',
+        extra_context={'project_name': 'TheGreatest'},
+    )
+
+This works as command-line parameters as well:
+
+.. code-block:: bash
+
+    snipkit --no-input snipkit-pypackage/ project_name=TheGreatest
+
+You will also need to add these keys to the ``snipkit.json`` or ``.snipkitrc``.
+
+
+Example: Injecting a Timestamp
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If you have ``snipkit.json`` that has the following keys:
+
+.. code-block:: JSON
+
+    {
+        "timestamp": "{{ snipkit.timestamp }}"
+    }
+
+
+This Python script will dynamically inject a timestamp value as the project is
+generated:
+
+.. code-block:: python
+
+    from snipkit.main import snipkit
+
+    from datetime import datetime
+
+    snipkit(
+        'snipkit-django',
+        extra_context={'timestamp': datetime.utcnow().isoformat()}
+    )
+
+How this works:
+
+1. The script uses ``datetime`` to get the current UTC time in ISO format.
+2. To generate the project, ``snipkit()`` is called, passing the timestamp
+   in as context via the ``extra_context``` dict.
