@@ -66,7 +66,7 @@ def test_is_repo_url_for_local_urls(local_repo_url) -> None:
 
 def test_expand_abbreviations() -> None:
     """Validate `repository.expand_abbreviations` correctly translate url."""
-    template = 'gh:audreyfeldroy/snipkit-pypackage'
+    template = 'gh:khulnasoft/snipkit'
 
     # This is not a valid repo url just yet!
     # First `repository.expand_abbreviations` needs to translate it

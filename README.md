@@ -39,7 +39,7 @@ The recommended way to use Snipkit as a command line utility is to run it with [
 # Then it'll create your Python package in the current working directory,
 # based on those values.
 # For the sake of brevity, repos on GitHub can just use the 'gh' prefix
-$ pipx run snipkit gh:audreyfeldroy/snipkit-pypackage
+$ pipx run snipkit gh:khulnasoft/snipkit
 ```
 
 **Use a local template**

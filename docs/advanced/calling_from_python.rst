@@ -13,7 +13,7 @@ You can use Snipkit from Python:
     snipkit('snipkit-pypackage/')
 
     # Create project from the snipkit-pypackage.git repo template
-    snipkit('https://github.com/audreyfeldroy/snipkit-pypackage.git')
+    snipkit('https://github.com/khulnasoft/snipkit.git')
 
 This is useful if, for example, you're writing a web framework and need to provide developers with a tool similar to `django-admin.py startproject` or `npm init`.
 

@@ -25,14 +25,14 @@ from snipkit import exceptions, vcs
         ),
         ('https://bitbucket.org/foo/bar.hg', 'hg', 'https://bitbucket.org/foo/bar.hg'),
         (
-            'https://github.com/audreyfeldroy/snipkit-pypackage.git',
+            'https://github.com/khulnasoft/snipkit.git',
             'git',
-            'https://github.com/audreyfeldroy/snipkit-pypackage.git',
+            'https://github.com/khulnasoft/snipkit.git',
         ),
         (
-            'https://github.com/audreyfeldroy/snipkit-pypackage',
+            'https://github.com/khulnasoft/snipkit',
             'git',
-            'https://github.com/audreyfeldroy/snipkit-pypackage',
+            'https://github.com/khulnasoft/snipkit',
         ),
         (
             'git@gitorious.org:snipkit-gitorious/snipkit-gitorious.git',

@@ -7,7 +7,7 @@ Grab a Snipkit template
 
 First, clone a Snipkit project template::
 
-    $ git clone https://github.com/audreyfeldroy/snipkit-pypackage.git
+    $ git clone https://github.com/khulnasoft/snipkit.git
 
 Make your changes
 -----------------
@@ -40,14 +40,14 @@ Works directly with git and hg (mercurial) repos too
 
 To create a project from the snipkit-pypackage.git repo template::
 
-    $ snipkit gh:audreyfeldroy/snipkit-pypackage
+    $ snipkit gh:khulnasoft/snipkit
 
 Snipkit knows abbreviations for Github (``gh``), Bitbucket (``bb``), and
 GitLab (``gl``) projects, but you can also give it the full URL to any
 repository::
 
-    $ snipkit https://github.com/audreyfeldroy/snipkit-pypackage.git
-    $ snipkit git+ssh://git@github.com/audreyfeldroy/snipkit-pypackage.git
+    $ snipkit https://github.com/khulnasoft/snipkit.git
+    $ snipkit git+ssh://git@github.com/khulnasoft/snipkit.git
     $ snipkit hg+ssh://hg@bitbucket.org/khulnasoft/snipkit-pypackage
 
 You will be prompted to enter a bunch of project config values. (These are
@@ -58,7 +58,7 @@ that you entered. It will be placed in your current directory.
 
 And if you want to specify a branch you can do that with::
 
-    $ snipkit https://github.com/audreyfeldroy/snipkit-pypackage.git --checkout develop
+    $ snipkit https://github.com/khulnasoft/snipkit.git --checkout develop
 
 Works with private repos
 ------------------------

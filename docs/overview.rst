@@ -32,7 +32,7 @@ You must have:
 
 Beyond that, you can have whatever files/directories you want.
 
-See https://github.com/audreyfeldroy/snipkit-pypackage for a real-world example
+See https://github.com/khulnasoft/snipkit for a real-world example
 of this.
 
 Output

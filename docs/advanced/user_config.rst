@@ -36,7 +36,7 @@ Example user config:
     snipkits_dir: "/home/khulnasoft/my-custom-snipkits-dir/"
     replay_dir: "/home/khulnasoft/my-custom-replay-dir/"
     abbreviations:
-        pp: https://github.com/audreyfeldroy/snipkit-pypackage.git
+        pp: https://github.com/khulnasoft/snipkit.git
         gh: https://github.com/{0}.git
         bb: https://bitbucket.org/{0}
 

@@ -15,7 +15,7 @@ Case Study: snipkit-pypackage
 *snipkit-pypackage* is a snipkit template that creates the starter boilerplate for a Python package.
 
 .. note:: There are several variations of it, but for this tutorial we'll use
-   the original version at https://github.com/audreyfeldroy/snipkit-pypackage/.
+   the original version at https://github.com/khulnasoft/snipkit/.
 
 Step 1: Generate a Python Package Project
 ------------------------------------------
@@ -26,7 +26,7 @@ At the command line, run the snipkit command, passing in the link to snipkit-pyp
 
 .. code-block:: bash
 
-    $ snipkit https://github.com/audreyfeldroy/snipkit-pypackage.git
+    $ snipkit https://github.com/khulnasoft/snipkit.git
 
 Local Cloning of Project Template
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -94,7 +94,7 @@ How did that work?
 Step 3: Observe How It Was Generated
 ------------------------------------
 
-Let's take a look at snipkit-pypackage together. Open https://github.com/audreyfeldroy/snipkit-pypackage in a new browser window.
+Let's take a look at snipkit-pypackage together. Open https://github.com/khulnasoft/snipkit in a new browser window.
 
 {{ snipkit.project_slug }}
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -110,7 +110,7 @@ AUTHORS.rst
 ~~~~~~~~~~~
 
 Look at the raw version of `{{ snipkit.project_slug }}/AUTHORS.rst`, at
-https://raw.github.com/audreyfeldroy/snipkit-pypackage/master/%7B%7Bsnipkit.project_slug%7D%7D/AUTHORS.rst.
+https://raw.github.com/khulnasoft/snipkit/master/%7B%7Bsnipkit.project_slug%7D%7D/AUTHORS.rst.
 
 Observe how it corresponds to the `AUTHORS.rst` file that you generated.
 
